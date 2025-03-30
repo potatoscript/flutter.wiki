@@ -187,19 +187,4 @@ class _MyButtonState extends State<MyButton> {
 
 Widgets are the heart of Flutter. Understanding how to use **Stateless** and **Stateful** widgets allows you to create powerful and dynamic mobile apps. By organizing your widgets efficiently, you can create beautiful user interfaces and interactive experiences for your users.
 
----
-
-### Visual Examples of Flutter Widgets
-
-- **Text Widget**:  
-  ![Text Widget](https://flutter.dev/images/flutter-logo-sharing.png)
-
-- **Container Widget**:  
-  ![Container Widget](https://i.pinimg.com/originals/26/f4/56/26f456b680083a273fc918d08000d1c4.jpg)
-
-- **Column Widget**:  
-  ![Column Widget](https://www.fluttercampus.com/_img/flutter_row_column_widgets.jpg)
-
-- **Row Widget**:  
-  ![Row Widget](https://flutter.dev/assets/flutter-row-widget-8b6c5a75ee8f6b1e97f9d9d7fe13a99d8f71b26202f8c33a1d57d69cf9d54490.png)
 
