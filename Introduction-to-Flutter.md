@@ -8,8 +8,6 @@ Flutter is a framework created by Google that helps developers create apps for b
 - **Beautiful**: Flutter comes with a wide range of pre-made widgets that help you create attractive apps.
 - **Single Codebase**: Write your app once, and it works on both Android and iOS!
 
-![Flutter Logo](https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Flutter_logo_2021.svg/1200px-Flutter_logo_2021.svg.png)
-
 ---
 
 ### Step 1: Installing Flutter
@@ -247,14 +245,3 @@ Flutter is a powerful tool for building beautiful apps, and now you’re on your
 
 ---
 
-### Icons to Use in Your Flutter Apps
-
-- **AppBar**:  
-  ![AppBar Icon](https://flutter.dev/images/flutter-logo-sharing.png)
-  
-- **Button**:  
-  ![Button Icon](https://flutter.dev/assets/images/flutter-logo-sharing.png)
-  
-- **Text**:  
-  ![Text Icon](https://flutter.dev/images/flutter-logo-sharing.png)  
-  
